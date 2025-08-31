@@ -124,7 +124,7 @@ class GiftBuyer:
         while self.autobuy_enabled:
             try:
                 res = await client(functions.payments.GetStarGiftsRequest(hash=self.current_hash))
-                print("Recieved response from telegram")
+                print(f"[{time.strftime('%H:%M:%S')}] Recieved response from telegram")
                 
                 if isinstance(res, types.payments.StarGifts):
                     # Update received
